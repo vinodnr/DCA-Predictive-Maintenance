@@ -1,0 +1,10 @@
+Model,Condition,NB_Model,NB_TreatAll,NB_TreatNone,Above_Baseline
+XGBoost,FD001 (In-domain),0.0188,-0.0721,0.0,True
+XGBoost,FD003 (Fault shift),0.0127,-0.0807,0.0,True
+XGBoost,FD004 (Full shift),0.0103,-0.0769,0.0,True
+LSTM,FD001 (In-domain),0.0304,-0.0642,0.0,True
+LSTM,FD003 (Fault shift),0.0055,-0.0766,0.0,True
+LSTM,FD004 (Full shift),0.0,-0.0721,0.0,True
+GRU,FD001 (In-domain),0.0288,-0.0642,0.0,True
+GRU,FD003 (Fault shift),0.0055,-0.0766,0.0,True
+GRU,FD004 (Full shift),0.0,-0.0721,0.0,True

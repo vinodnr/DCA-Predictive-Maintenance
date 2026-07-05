@@ -1,0 +1,10 @@
+Model,Condition,NB_Model,NB_TreatAll,NB_TreatNone,Above_Baseline
+XGBoost,OC1 (In-domain),0.0921,0.083,0.0,True
+XGBoost,OC2 (Speed shift),0.2471,0.2471,0.0,False
+XGBoost,OC3 (Load shift),0.2963,0.2967,0.0,False
+LSTM,OC1 (In-domain),0.086,0.086,0.0,False
+LSTM,OC2 (Speed shift),0.2535,0.2535,0.0,False
+LSTM,OC3 (Load shift),0.311,0.311,0.0,False
+GRU,OC1 (In-domain),0.086,0.086,0.0,False
+GRU,OC2 (Speed shift),0.2535,0.2535,0.0,False
+GRU,OC3 (Load shift),0.311,0.311,0.0,False

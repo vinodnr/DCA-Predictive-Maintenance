@@ -1,0 +1,7 @@
+Model,Condition,Slope_Before,Slope_After,AUDC_Before,AUDC_After,ΔAUDC_Recal,Pct_Recovery
+XGBoost,OC2 (Speed shift),0.145,0.755,0.0838,0.1118,0.028,33.4
+XGBoost,OC3 (Load shift),-0.574,0.847,0.093,0.1526,0.0596,64.1
+LSTM,OC2 (Speed shift),0.337,0.358,0.0774,0.1085,0.0311,40.2
+LSTM,OC3 (Load shift),0.232,0.211,0.0954,0.153,0.0576,60.4
+GRU,OC2 (Speed shift),0.337,0.938,0.0774,0.1089,0.0315,40.7
+GRU,OC3 (Load shift),0.232,0.882,0.0954,0.1538,0.0584,61.2

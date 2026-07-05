@@ -1,0 +1,10 @@
+Model,Condition,RMSE,MAE,R2
+XGBoost,OC1 (In-domain),1162.463,1021.574,-2.661
+XGBoost,OC2 (Speed shift),1208.097,1056.416,-5.177
+XGBoost,OC3 (Load shift),1281.486,1162.374,-6.065
+LSTM,OC1 (In-domain),631.495,539.0,-0.107
+LSTM,OC2 (Speed shift),725.805,656.428,-1.271
+LSTM,OC3 (Load shift),719.554,627.825,-1.276
+GRU,OC1 (In-domain),631.494,539.0,-0.107
+GRU,OC2 (Speed shift),725.804,656.427,-1.271
+GRU,OC3 (Load shift),719.552,627.823,-1.276

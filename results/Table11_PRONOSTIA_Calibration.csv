@@ -1,0 +1,10 @@
+Model,Condition,Brier,BSS,Cal_Slope,Cal_Intercept
+XGBoost,OC1 (In-domain),0.1305,0.059,0.998,-0.003
+XGBoost,OC2 (Speed shift),0.2334,-0.081,0.129,-0.605
+XGBoost,OC3 (Load shift),0.2672,-0.159,-0.505,-1.378
+LSTM,OC1 (In-domain),0.1405,0.0,0.717,-0.451
+LSTM,OC2 (Speed shift),0.2413,-0.106,0.337,-0.211
+LSTM,OC3 (Load shift),0.2759,-0.179,0.233,-0.146
+GRU,OC1 (In-domain),0.1405,-0.0,0.717,-0.451
+GRU,OC2 (Speed shift),0.2413,-0.106,0.337,-0.211
+GRU,OC3 (Load shift),0.2759,-0.179,0.233,-0.146

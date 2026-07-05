@@ -1,0 +1,7 @@
+Model,Condition,Slope_Before,Slope_After,AUDC_Before,AUDC_After,ΔAUDC_Recal,Pct_Recovery
+XGBoost,FD003 (Fault shift),1.059,0.713,0.0098,0.0092,-0.0006,-6.1
+XGBoost,FD004 (Full shift),1.317,1.004,0.0051,0.0061,0.001,19.6
+LSTM,FD003 (Fault shift),0.287,0.82,0.0048,0.0048,0.0,0.0
+LSTM,FD004 (Full shift),0.43,0.747,0.0,0.0003,0.0003,0.0
+GRU,FD003 (Fault shift),0.267,0.816,0.0049,0.0049,0.0,0.0
+GRU,FD004 (Full shift),1.019,1.01,0.0,0.0023,0.0023,0.0

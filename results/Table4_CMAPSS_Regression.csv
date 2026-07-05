@@ -1,0 +1,10 @@
+Model,Condition,RMSE,MAE,R2
+XGBoost,FD001 (In-domain),17.774,12.524,0.585
+XGBoost,FD003 (Fault shift),17.861,12.17,0.483
+XGBoost,FD004 (Full shift),49.369,46.281,-2.759
+LSTM,FD001 (In-domain),13.784,9.715,0.785
+LSTM,FD003 (Fault shift),23.758,11.845,0.201
+LSTM,FD004 (Full shift),29.84,22.157,-0.194
+GRU,FD001 (In-domain),16.199,10.798,0.703
+GRU,FD003 (Fault shift),24.841,12.316,0.127
+GRU,FD004 (Full shift),25.72,18.817,0.113
