@@ -32,10 +32,11 @@ This repository provides a lightweight workflow that reproduces all published re
 
 ## Steps
 
-1. Open `notebooks/DCA_Predictive_Maintenance_Reproduce.ipynb` in Google Colab.
-2. Download `processed_data_and_models.zip` from the GitHub Releases page.
-3. Upload the archive when prompted.
-4. Select **Runtime → Run all**.
+1. Open `/notebooks/DCA_Predictive_Maintenance_Reproduce.ipynb` in Google Colab.
+2. Download `/processed_data/processed_data_and_models.zip` from the GitHub Releases page.
+3. Select **Runtime → Run all**.
+4. Upload the archive processed_data_and_models.zip when prompted.
+
 
 The notebook reproduces:
 
